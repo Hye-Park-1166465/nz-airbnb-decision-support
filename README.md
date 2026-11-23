@@ -20,14 +20,16 @@ Listing prices are recorded in NZD per night.
 ## Tools and Technologies
 
 **Currently used**
-- PostgreSQL
-- pgAdmin 4
-- SQL
+
+- PostgreSQL, pgAdmin 4, SQL
+- Python, pandas	
+- Matplotlib, Jupyter Notebook	
+- VS Code
 
 **Planned for further development**
-- Python and pandas
+- Interactive mapping
 - Flask
-- Data visualisation and mapping tools
+- Decision-support application
 
 ## Analysis Progress
 
@@ -40,6 +42,10 @@ Listing prices are recorded in NZD per night.
 - Compared mean and median nightly prices
 - Analysed regional price differences
 - Identified the five regions with the highest median nightly prices among regions with at least 100 valid price records
+- Validated listing IDs and missing price values using Python and pandas.
+- Analysed the distribution of listings by room type.
+- Created a bar chart using Matplotlib.
+- Uploaded the Jupyter Notebook to GitHub.
 
 ### Current Findings
 
