@@ -1,10 +1,17 @@
 # New Zealand Airbnb Decision Support
 
-A data-driven project exploring short-term rental listings in New Zealand to support informed decisions by prospective and existing hosts.
+A data-driven decision support project aimed at identifying promising locations for starting a profitable short-term rental business in New Zealand.
 
 ## Project Goal
 
-The goal is to develop a decision-support tool that helps users understand local rental markets, compare similar properties, and evaluate nightly price ranges using real listing data.
+The goal of this project is to support location-based business decisions by analysing short-term rental market opportunities across New Zealand.
+
+Using real Airbnb listing data, the project aims to:
+
+- Compare short-term rental markets across different locations.
+- Analyse accommodation types, nightly prices, and market characteristics.
+- Identify locations with strong potential for short-term rental operations.
+- Build a foundation for future profitability analysis by incorporating property costs, occupancy estimates, and operating expenses.
 
 The project focuses on data quality, transparent analysis, and practical business decision-making.
 
