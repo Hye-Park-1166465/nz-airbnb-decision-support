@@ -1,5 +1,5 @@
 SELECT COUNT(*) AS total_rows,
-       COUNT(DISTINCT id) AS uniqure_ids
+       COUNT(DISTINCT id) AS unique_ids
 FROM public.listings;
 
 -- Check 3: Count missing price values
